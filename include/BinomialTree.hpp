@@ -27,6 +27,8 @@ class BinomialTree {
 
         double price() const;
 
+        double payoff(double) const;
+
 
 
 };
